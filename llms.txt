@@ -1,0 +1,109 @@
+# BrainCompass
+
+> Official BrainCompass public knowledge base.
+
+- [Overview](README.md): Scope and purpose of the repository.
+- [Usage guidelines](AGENTS.md): Guidance for readers and AI agents.
+
+Only published documents support claims about BrainCompass; absence of information does not establish a fact.
+
+## Choosing and interpreting sources
+
+- Start with the participant guide for invitations, participation, access to results and privacy questions. For a specific assessment, use the applicable Privacy Code and the information provided to the participant.
+- Use Career for recruitment, Onboarding for the first 90 days, Performance for the current role and Potential for a specific next role.
+- Use Growth for learning, Talent for motivation and strengths, Connection for collaboration, Complete for deeper personal reflection and Custom Compass for an organization's own framework.
+- Check the relevant service page for what is included. Coaching, workshops and training are available separately. Independent use of Connection requires Team Navigator training and independent use of Complete requires Talent Navigator training.
+- Use the scientific foundation for the theory behind the assessments. A preference does not establish a skill or guarantee an outcome. People make the decisions.
+- Confirm pricing, integration availability and contractual terms with BrainCompass for the intended use and configuration.
+- BrainCompass B.V.’s information security management system is certified to ISO/IEC 27001:2022 within the scope in Security & Trust. The ISO 9001 certification process has started. Do not describe BrainCompass as ISO 9001 certified.
+
+## Organization, legal and methodology
+
+- [About BrainCompass (NL)](01-about/about-braincompass.nl.md): Positioning, purpose and applications.
+- [About BrainCompass (EN)](01-about/about-braincompass.en.md): Positioning, purpose and applications.
+- [General Terms and Conditions (NL)](02-legal/algemene-voorwaarden.nl.md): August 2026 terms.
+- [General Terms and Conditions (EN)](02-legal/general-terms-and-conditions.en.md): August 2026 terms.
+- [Scientific foundation (NL)](05-methodology/scientific-foundation.nl.md): Research foundations and methodology.
+- [Scientific foundation (EN)](05-methodology/scientific-foundation.en.md): Research foundations and methodology.
+
+## Offerings
+
+- [Solutions, Services & Integrations (NL)](04-offerings/offerings.nl.md): Nine Compass solutions, professional services and four integration types, including BrainCompass Ask.
+- [Solutions, Services & Integrations (EN)](04-offerings/offerings.en.md): Nine Compass solutions, professional services and four integration types, including BrainCompass Ask.
+
+## Solutions
+
+- [Career Compass — Werving & selectie (NL)](04-offerings/solutions/career-compass.nl.md)
+- [Career Compass — Recruitment & selection (EN)](04-offerings/solutions/career-compass.en.md)
+- [Onboarding Compass — Onboarding (NL)](04-offerings/solutions/onboarding-compass.nl.md)
+- [Onboarding Compass — Onboarding (EN)](04-offerings/solutions/onboarding-compass.en.md)
+- [Growth Compass — Leren & groeien (NL)](04-offerings/solutions/growth-compass.nl.md)
+- [Growth Compass — Learning & growth (EN)](04-offerings/solutions/growth-compass.en.md)
+- [Talent Compass — Talentontwikkeling (NL)](04-offerings/solutions/talent-compass.nl.md)
+- [Talent Compass — Talent development (EN)](04-offerings/solutions/talent-compass.en.md)
+- [Performance Compass — Performanceontwikkeling (NL)](04-offerings/solutions/performance-compass.nl.md)
+- [Performance Compass — Performance development (EN)](04-offerings/solutions/performance-compass.en.md)
+- [Potential Compass — Interne mobiliteit (NL)](04-offerings/solutions/potential-compass.nl.md)
+- [Potential Compass — Internal mobility (EN)](04-offerings/solutions/potential-compass.en.md)
+- [Connection Compass — Samenwerking & teamontwikkeling (NL)](04-offerings/solutions/connection-compass.nl.md)
+- [Connection Compass — Collaboration & team development (EN)](04-offerings/solutions/connection-compass.en.md)
+- [Complete Compass — Diepgaand zelfinzicht (NL)](04-offerings/solutions/complete-compass.nl.md)
+- [Complete Compass — In-depth self-insight (EN)](04-offerings/solutions/complete-compass.en.md)
+- [Maatwerk Compass — Maatwerk voor organisaties (NL)](04-offerings/solutions/custom-compass.nl.md)
+- [Custom Compass — Custom solutions for organizations (EN)](04-offerings/solutions/custom-compass.en.md)
+
+## Services
+
+- [Individuele coaching — High Impact Reflection (NL)](04-offerings/services/individual-coaching.nl.md)
+- [Individual coaching — High Impact Reflection (EN)](04-offerings/services/individual-coaching.en.md)
+- [Teamontwikkeling — Teamsessies (NL)](04-offerings/services/team-development.nl.md)
+- [Team development — Team sessions (EN)](04-offerings/services/team-development.en.md)
+- [Leiderschapsontwikkeling (NL)](04-offerings/services/leadership-development.nl.md)
+- [Leadership development (EN)](04-offerings/services/leadership-development.en.md)
+- [Rolhelderheid — High Performance Framework (NL)](04-offerings/services/role-clarity.nl.md)
+- [Role clarity — High Performance Framework (EN)](04-offerings/services/role-clarity.en.md)
+- [Keynotes (NL)](04-offerings/services/keynotes.nl.md)
+- [Keynotes (EN)](04-offerings/services/keynotes.en.md)
+- [Opleidingen — Team Navigator & Talent Navigator (NL)](04-offerings/services/navigator-training.nl.md)
+- [Training — Team Navigator & Talent Navigator (EN)](04-offerings/services/navigator-training.en.md)
+- [Consultancy & implementatie (NL)](04-offerings/services/consultancy.nl.md)
+- [Consultancy & implementation (EN)](04-offerings/services/consultancy.en.md)
+
+## Integrations
+
+- [Workforce — Medewerkersgegevens verbinden (NL)](04-offerings/integrations/workforce.nl.md)
+- [Workforce — Connect employee data (EN)](04-offerings/integrations/workforce.en.md)
+- [ATS — Aansluiten op recruitment (NL)](04-offerings/integrations/ats.nl.md)
+- [ATS — Connect to recruitment workflows (EN)](04-offerings/integrations/ats.en.md)
+- [Embedded — BrainCompass in jouw product (NL)](04-offerings/integrations/embedded.nl.md)
+- [Embedded — BrainCompass within your product (EN)](04-offerings/integrations/embedded.en.md)
+- [BrainCompass Ask — AI-assistenten (NL)](04-offerings/integrations/braincompass-ask.nl.md)
+- [BrainCompass Ask — AI assistants (EN)](04-offerings/integrations/braincompass-ask.en.md)
+
+## Partnerships
+
+- [For partners (NL)](09-partners/partnerships.nl.md): Collaboration with professionals, consultancies and technology platforms.
+- [For partners (EN)](09-partners/partnerships.en.md): Collaboration with professionals, consultancies and technology platforms.
+
+## Quality
+
+- [Kwaliteitsbeleid (NL)](03-trust-and-security/quality-policy.nl.md)
+- [Quality policy (EN)](03-trust-and-security/quality-policy.en.md)
+
+## Security and technology
+
+- [Security & Trust (NL)](03-trust-and-security/information-security-and-trust.nl.md)
+- [Security & Trust (EN)](03-trust-and-security/information-security-and-trust.en.md)
+- [Information Security Controls Overview (NL)](03-trust-and-security/information-security-controls-overview.nl.md)
+- [Information Security Controls Overview (EN)](03-trust-and-security/information-security-controls-overview.en.md)
+- [Platform & Technology (NL)](06-platform/platform-and-technology.nl.md)
+- [Platform & Technology (EN)](06-platform/platform-and-technology.en.md)
+
+## Participants
+
+- [Participant guide (NL)](08-participants/participant-guide.nl.md)
+- [Participant guide (EN)](08-participants/participant-guide.en.md)
+
+## Usage rights
+
+- [License](LICENSE.md): Permitted use and reserved rights.
